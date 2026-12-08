@@ -1,0 +1,5 @@
+== local checks ==
+PNG 1024x1024: pass
+size: 24059 bytes (< 1048576): pass
+deterministic (two runs byte-identical): pass
+stdlib-only, offline: pass
